@@ -1,0 +1,42 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+build/
+temp/
+
+# Log files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / Editor directories
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local / Temp files
+files.txt
+
+# Large video assets that are only local
+《三体•黑暗森林》桌游玩法特色.mp4
+
+# Security Credentials (CRITICAL PRIVACY)
+ssh密码.txt
+*密码*
+*password*
+*.key
+*.pem
+
+# Unused local backups and design folders (not needed for Git)
+src/components/HomeScene3D.tsx.bak
+三体黑暗森林/
+结算动画/
+starmap_coords.json
+
