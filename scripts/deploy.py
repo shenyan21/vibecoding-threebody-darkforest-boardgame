@@ -33,6 +33,12 @@ sftp = ssh.open_sftp()
 
 base = "C:/apps/threebody"
 
+# 清理远程不需要的私人文档与脚本
+print("Cleaning up remote documents and scripts...")
+ssh.exec_command("del /F /Q C:\\apps\\threebody\\README.md 2>nul")
+ssh.exec_command("del /F /Q C:\\apps\\threebody\\AGENT.md 2>nul")
+ssh.exec_command("rmdir /S /Q C:\\apps\\threebody\\scripts 2>nul")
+
 def ensure_dir(p):
     d = "/".join(p.split("/")[:-1])
     parts = d.split("/")
@@ -52,7 +58,7 @@ def should_skip(filepath):
     skip_patterns = [
         "__pycache__", ".git/", "node_modules/", "tests/", "docs/",
         "卡牌美术/", "结算动画/", "《三体•黑暗森林》桌游玩法特色.mp4",
-        "ssh密码.txt"
+        "ssh密码.txt", "README.md", "AGENT.md", "scripts/"
     ]
     for pattern in skip_patterns:
         if pattern in normalized:

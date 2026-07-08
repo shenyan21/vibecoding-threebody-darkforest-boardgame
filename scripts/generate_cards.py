@@ -538,8 +538,16 @@ def reset_output_directory() -> None:
 def generate_contact_sheet(
     records: list[dict[str, Any]], representative_files: dict[str, str]
 ) -> Path:
+    unique_records = []
+    seen_sources = set()
+    for record in records:
+        src_idx = record["source_index"]
+        if src_idx not in seen_sources:
+            seen_sources.add(src_idx)
+            unique_records.append(record)
+
     columns = 4
-    rows = math.ceil(len(records) / columns)
+    rows = math.ceil(len(unique_records) / columns)
     cell_width, cell_height = 248, 356
     sheet = Image.new(
         "RGB", (columns * cell_width, rows * cell_height), (8, 12, 18)
@@ -548,7 +556,7 @@ def generate_contact_sheet(
     label_font = load_font(BOLD_FONT_PATH, 17)
     code_font = load_font(REGULAR_FONT_PATH, 12)
 
-    for index, record in enumerate(records):
+    for index, record in enumerate(unique_records):
         column = index % columns
         row = index // columns
         x = column * cell_width

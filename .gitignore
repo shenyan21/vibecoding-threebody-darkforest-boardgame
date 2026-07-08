@@ -42,3 +42,11 @@ ssh密码.txt
 # Backup files
 *.bak
 **/*.bak
+
+# Development documentation
+AGENT.md
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.pyc
