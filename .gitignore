@@ -34,9 +34,11 @@ ssh密码.txt
 *.key
 *.pem
 
-# Unused local backups and design folders (not needed for Git)
-src/components/HomeScene3D.tsx.bak
+# Unused local asset folders and drafts
 三体黑暗森林/
+卡牌美术/
 结算动画/
-starmap_coords.json
 
+# Backup files
+*.bak
+**/*.bak

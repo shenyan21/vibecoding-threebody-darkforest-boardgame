@@ -8,9 +8,13 @@
 </p>
 
 <p align="center">
-  <a href="#游戏特色">游戏特色</a> •
-  <a href="#快速开始">快速开始</a> •
-  <a href="#规则摘要">规则摘要</a>
+  <a href="#-游戏特色">游戏特色</a> •
+  <a href="#-视觉画廊">视觉画廊</a> •
+  <a href="#-艺术与美术视觉">艺术与美术</a> •
+  <a href="#-快速开始">快速开始</a> •
+  <a href="#-核心规则摘要">规则摘要</a> •
+  <a href="#-双地图支持">双地图支持</a> •
+  <a href="#-开发者模式与部署指南">开发部署</a>
 </p>
 
 ---
@@ -27,7 +31,7 @@
 
 ---
 
-## 游戏特色
+## ✨ 游戏特色
 
 *   🛸 **极致的“黑暗森林”博弈**
     监听、广播、反击、打击等动作全在暗中博弈，猜疑链和技术爆炸机制让局势瞬息万变。
@@ -46,44 +50,55 @@
 
 ---
 
-## 📸 视觉画廊 (Visual Gallery)
+## 📸 视觉画廊
 
 ### 🖥️ 核心 UI 界面展示
 
 <table>
   <tr>
-    <td align="center"><b>🌌 3D 互动大厅 (首页)</b></td>
-    <td align="center"><b>📦 桌游盒 3D 建模交互 (动态)</b></td>
+    <td align="center"><b>📦 首页动态效果</b></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/home_page.png" alt="3D互动大厅" width="100%" /></td>
-    <td><img src="docs/screenshots/threebody_3d_cube.webp" alt="桌游盒3D建模交互" width="100%" /></td>
+    <td><img src="docs/screenshots/threebody_3d_cube.webp" alt="首页动态效果" width="100%" /></td>
   </tr>
   <tr> 
     <td align="center"><b>🚪 联机准备房间</b></td>
-    <td align="center"><b>🌊 卡牌斜向瀑布流 (动态)</b></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/room_page.png" alt="准备房间" width="100%" /></td>
-    <td><img src="docs/screenshots/threebody_waterfall.webp" alt="卡牌斜向瀑布流" width="100%" /></td>
+    <td><img src="docs/screenshots/room_page.png" alt="联机准备房间" width="100%" /></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>🎮 游戏主界面</b></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="docs/screenshots/game_page.png" alt="游戏星图主界面" width="100%" /></td>
+    <td colspan="2"><img src="docs/screenshots/game_page.png" alt="游戏主界面" width="100%" /></td>
   </tr>
 </table>
 
+
 ---
 
-## 🎨 艺术与美术视觉 (Art & Design)
+## 🎨 艺术与美术视觉
 
-### 🎴 高质量卡牌设计
-项目内置了 **72张 `768×1024` 的高质量卡牌**，涵盖各类星际建设、打击手段与科技防线。
+### 🎴 高质量卡牌与星系身份卡设计
+项目内置了 **72张 `768×1024` 的高质量卡牌**（包含了各类卡牌的多张变体，在 22 个卡牌代码总览中有一定重复），涵盖各类星际建设、打击手段与科技防线；同时包含 **9个独特的星系身份卡**（圆形裁剪设计，用于玩家母星指代）。
 
+#### 🃏 精美功能卡牌总览
 <p align="center">
   <img src="output_cards/card_contact_sheet.jpg" alt="卡牌总览" width="95%" />
+</p>
+
+#### 🪐 圆形星系身份卡展示
+<p align="center">
+  <img src="output_cards/identity_1.png" width="85px" />
+  <img src="output_cards/identity_2.png" width="85px" />
+  <img src="output_cards/identity_3.png" width="85px" />
+  <img src="output_cards/identity_4.png" width="85px" />
+  <img src="output_cards/identity_5.png" width="85px" />
+  <img src="output_cards/identity_6.png" width="85px" />
+  <img src="output_cards/identity_7.png" width="85px" />
+  <img src="output_cards/identity_8.png" width="85px" />
+  <img src="output_cards/identity_9.png" width="85px" />
 </p>
 
 重新生成或自定义卡牌需要 Python 3 与 Pillow 库：
@@ -96,7 +111,7 @@ npm run generate:cards
 
 ---
 
-## 快速开始
+## 🚀 快速开始
 
 ### 运行环境
 *   Node.js 20+
@@ -130,7 +145,7 @@ npm run generate:cards
 
 ---
 
-## 规则摘要
+## 📜 核心规则摘要
 
 *   **回合与能量**：每位文明初始拥有 4 点能量。除首回合外，每回合基础回复 1 点，并根据本方已建造的设施增加产能。
 *   **广播与回应**：
@@ -152,7 +167,7 @@ npm run generate:cards
 
 ---
 
-## 🛠️ 开发者模式
+## 🛠️ 开发者模式与部署指南
 
 为了方便调试与地图扩展，游戏内集成了一个高度易用的**可视化坐标校准工具**：
 *   **入口**：位于游戏开始前的房间大厅页面（`Lobby.tsx`）的房间设置区域下方。
